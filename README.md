@@ -38,3 +38,15 @@ to the extracted project folder and run:
 ```r
 source("verify.R")
 source("audit/run.R")
+
+```
+
+Instructions for full model refitting are provided in the
+replication package.
+
+## Original submission
+
+The R files in the repository root correspond to the original
+submission and are retained for reproducibility. For the revised
+manuscript, please use the replication package provided in
+Release v2.0.0.
